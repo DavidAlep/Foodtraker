@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodTracker - Mi Diario de Comidas</title>
+    <link rel="stylesheet" href="views/resounces/css/styles.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="#">Servicios ▾</a>
+                    <ul class="dropdown-content">
+                        <li><a href="#">Restaurante</a></li>
+                        <li><a href="#">Bar</a></li>
+                        <li><a href="#">Eventos</a></li>
+                        <li><a href="#">Contáctenos</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Pedidos</a></li>
+                <li><a href="#">Facturar</a></li>
+            </ul>
+            <img src="views/resounces/css/img/Imagen1 copy.png" alt="FoodTracker Logo" class="logo">
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <aside class="sidebar">
+            <h2>Registrar Comida</h2>
+            <form id="foodForm">
+                <label for="nombre">Nombre de la comida</label>
+                <input type="text" id="nombre" required>
+
+                <label for="hora">Hora</label>
+                <input type="time" id="hora" required>
+
+                <label for="calorias">Calorías</label>
+                <input type="number" id="calorias" required>
+
+                <button type="submit">Registrar</button>
+            </form>
+        </aside>
+
+        <section class="content">
+            <h1>Food Tracker</h1>
+            <p class="subtitulo">La mejor experiencia en tu diario de comidas</p>
+            
+            <h2>Comidas Registradas</h2>
+            <table id="tablaComidas">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Hora</th>
+                        <th>Calorías</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FoodTracker - Mi Diario de Comidas</p>
+    </footer>
+
+    <script src="."></script>
+</body>
+</html>

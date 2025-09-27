@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodTracker - Login</title>
+    <link rel="stylesheet" href="./views/resounces/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <div class="logo">
+                <img src="./views/resounces/img/Imagen1.png" alt="Logo de restaurante">
+            </div>
+            <hr>
+            <form id="loginForm">
+                <label for="usuario">USUARIO:</label>
+                <input type="text" id="usuario" name="usuario">
+
+                <label for="password">PASSWORD:</label>
+                <input type="password" id="password" name="password">
+                
+                <div class="checkbox-container">
+                    <input type="checkbox" id="mantener" name="mantener">
+                    <label for="mantener">Mantener la sesión abierta</label>
+                </div>
+
+                <button type="submit" class="btn-ingresar">INGRESAR</button>
+            </form>
+        </div>
+        <div class="right-panel"></div>
+    </div>
+    <script src="./controllers/app.js"></script>
+</body>
+</html>
